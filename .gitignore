@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+dist/
+release/
+installer_output/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# User data (created at runtime, never overwritten by updates)
+data/
+
+# Logs
+*.log
+*.err
