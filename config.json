@@ -1,0 +1,44 @@
+{
+  "llm": {
+    "provider": "auto",
+    "ollama_model": "llama3.1:8b",
+    "ollama_url": "http://localhost:11434",
+    "groq_api_key": "",
+    "groq_model": "llama-3.1-70b-versatile",
+    "anthropic_api_key": "",
+    "anthropic_model": "claude-3-5-sonnet-latest",
+    "openai_api_key": "",
+    "openai_model": "gpt-4o-mini",
+    "gemini_api_key": "",
+    "gemini_model": "gemini-2.5-flash",
+    "temperature": 0.3
+  },
+  "retrieval": {
+    "chunk_size": 1000,
+    "chunk_overlap": 200,
+    "top_k": 5,
+    "embed_model": "nomic-embed-text",
+    "ocr": false
+  },
+  "pubmed": {
+    "email": "researcher@example.com",
+    "api_key": "",
+    "custom_resolver": ""
+  },
+  "ui": {
+    "appearance": "dark",
+    "accent": "Blue"
+  },
+  "answer": {
+    "self_refine": false,
+    "use_memory": true,
+    "learn_from_chat": true,
+    "deep_read": false,
+    "hyde": false,
+    "flashrank": false
+  },
+  "paths": {
+    "data_dir": "",
+    "cache_dir": ""
+  }
+}

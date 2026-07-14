@@ -1,0 +1,16 @@
+# ResearchPal — native desktop app (CustomTkinter). Streamlit/torch no longer used.
+customtkinter>=5.2.2
+Pillow>=10.0.0
+PyMuPDF>=1.23.0
+chromadb>=1.5.0
+requests>=2.31.0
+python-docx>=1.1.0
+fpdf2>=2.7.6
+openpyxl>=3.1.0
+groq>=0.4.0
+pandas>=2.0.0
+numpy>=1.24.0
+flashrank>=0.2.0
+pytesseract>=0.3.10
+# packaging
+pyinstaller>=6.0.0
